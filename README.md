@@ -23,7 +23,6 @@ cd NotificationClimate
 
 pip install -r requirements.txt
 
-# 3. Configura tus credenciales
 cp .env.example .env
 ```
 
